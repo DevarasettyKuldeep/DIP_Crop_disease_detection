@@ -1,0 +1,38 @@
+# Data and generated train/validation/test splits
+dataset/
+Dataset_Split/
+
+# Saved model artifacts and experiment output
+*.h5
+*.keras
+models/
+artifacts/
+outputs/
+logs/
+tensorboard_logs/
+
+# Notebook and Python runtime files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local copies retained only for recovery
+backup_notebooks/

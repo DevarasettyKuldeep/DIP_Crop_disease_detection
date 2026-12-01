@@ -1,0 +1,16 @@
+# Install with: python -m pip install -r requirements.txt
+kagglehub
+split-folders
+tensorflow
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+Pillow
+opencv-python
+h5py
+tqdm
+requests
+jupyter
