@@ -6,13 +6,14 @@ Deep-learning experiments for multi-class crop disease detection. The project co
 
 | Path | Purpose |
 | --- | --- |
-| `CustomCNN.ipynb` | Custom convolutional neural-network experiment. |
-| `VGG16.ipynb` | VGG16 transfer-learning experiment. |
-| `ResNet50.ipynb` | ResNet50 transfer-learning experiment. |
-| `MobileNet.ipynb` | MobileNetV2 transfer-learning experiment. |
-| `EfficientNet.ipynb` | EfficientNetB0 transfer-learning experiment. |
-| `Comparison.ipynb` | Cross-model evaluation and comparison. |
+| `notebooks/CustomCNN.ipynb` | Custom convolutional neural-network experiment. |
+| `notebooks/VGG16.ipynb` | VGG16 transfer-learning experiment. |
+| `notebooks/ResNet50.ipynb` | ResNet50 transfer-learning experiment. |
+| `notebooks/MobileNet.ipynb` | MobileNetV2 transfer-learning experiment. |
+| `notebooks/EfficientNet.ipynb` | EfficientNetB0 transfer-learning experiment. |
+| `notebooks/Comparison.ipynb` | Cross-model evaluation and comparison. |
 | `download_dataset.py` | Downloads the source dataset into a local ignored directory. |
+| `docs/COMMIT_PLAN.md` | Nine-day project and commit schedule. |
 
 The image dataset, train/validation/test split, trained model files, notebooks' local checkpoints, and backup notebooks are deliberately excluded from Git. They are either large, generated, or machine-specific.
 
@@ -40,9 +41,10 @@ The notebooks create `Dataset_Split/` when needed, using a reproducible 70/15/15
 ## Running the experiments
 
 1. Download the dataset with `python download_dataset.py`.
-2. Run one model notebook from top to bottom.
-3. Use `Comparison.ipynb` after model runs and compatible output artifacts are available.
-4. Store final model artifacts outside Git (for example, a release asset, cloud storage, or an experiment tracker) and document their source and metrics.
+2. Launch Jupyter from the repository root (`jupyter notebook`) so relative paths to `dataset/`, `Dataset_Split/`, and saved `.h5` weights resolve consistently.
+3. Run one model notebook in `notebooks/` from top to bottom.
+4. Use `notebooks/Comparison.ipynb` after model runs and compatible output artifacts are available.
+5. Store final model artifacts outside Git (for example, a release asset, cloud storage, or an experiment tracker) and document their source and metrics.
 
 ## Reproducibility notes
 

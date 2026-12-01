@@ -11,7 +11,7 @@ This plan is for nine **real working days**. Make each commit after completing a
 | 5 | Review the ResNet50 notebook and record reproducible hyperparameters. | `feat: add resnet50 experiment configuration` |
 | 6 | Review the MobileNetV2 notebook and record resource/performance observations. | `feat: add mobilenet experiment notes` |
 | 7 | Review the EfficientNetB0 notebook and document its results. | `feat: add efficientnet experiment notes` |
-| 8 | Update comparison methodology, tables, and interpretation in `Comparison.ipynb`. | `feat: improve cross-model comparison` |
+| 8 | Update comparison methodology, tables, and interpretation in `notebooks/Comparison.ipynb`. | `feat: improve cross-model comparison` |
 | 9 | Final documentation pass: limitations, reproduction steps, and project cleanup. | `docs: finalize reproducibility guidance` |
 
 Each commit should contain the related notebook or documentation change, not only a timestamp-only change.
